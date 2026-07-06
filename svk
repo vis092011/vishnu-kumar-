@@ -1,0 +1,200 @@
+Create a modern, premium, conversion-focused landing page for AURA – Your Personal AI Learning Companion.
+
+Brand Identity
+
+- App Name: AURA
+- Tagline: Where Education Meets Intelligence
+- Mission: Make AI education simple, structured, practical, and accessible for everyone.
+- Audience: Students, beginners, professionals, and curious learners who want to understand and use AI effectively.
+
+Design Requirements
+
+- Clean, futuristic, and professional design.
+- Light theme with subtle gradients and modern glassmorphism effects.
+- Smooth scrolling and elegant animations.
+- Mobile-first responsive design.
+- Premium SaaS-style layout similar to leading AI products.
+- Use high-quality AI, learning, and technology illustrations.
+- Consistent branding throughout the page.
+
+Navigation Bar
+
+- Logo (AURA)
+- Home
+- Features
+- Learning Path
+- Pricing
+- FAQ
+- Contact
+- Sign In
+- Get Started button
+
+Hero Section
+
+Headline:
+Master AI With Confidence
+
+Subheadline:
+Learn artificial intelligence through structured lessons, interactive quizzes, practical examples, and your own AI learning companion.
+
+CTA Buttons:
+
+- Start Learning
+- Explore Curriculum
+
+Hero Visual:
+
+- Student interacting with an AI tutor
+- Modern AI dashboard preview
+- Learning progress visualization
+
+Problem Section
+
+Headline:
+AI Is Changing Everything—But Learning It Is Still Difficult
+
+Show common problems:
+
+- Too much scattered information
+- Complex technical jargon
+- No structured learning path
+- Lack of personalized guidance
+- Difficulty applying concepts in real life
+
+Solution Section
+
+Headline:
+Meet AURA
+
+Describe how AURA solves these problems:
+
+- Structured learning journey
+- AI-powered personal tutor
+- Interactive quizzes
+- Progress tracking
+- Beginner-friendly explanations
+- Real-world AI applications
+
+Features Section
+
+Display feature cards:
+
+1. AI Tutor
+   
+   - Ask questions anytime
+   - Instant explanations
+   - Personalized guidance
+
+2. Structured Learning Paths
+   
+   - Step-by-step curriculum
+   - Beginner to advanced progression
+
+3. Interactive Quizzes
+   
+   - Knowledge checks
+   - Reinforcement learning
+   - Immediate feedback
+
+4. Progress Tracking
+   
+   - Track completed modules
+   - Learning streaks
+   - Achievement milestones
+
+5. Practical AI Knowledge
+   
+   - Real-world examples
+   - Industry use cases
+   - Career-focused insights
+
+6. Lifetime Learning Access
+   
+   - Learn at your own pace
+   - Revisit lessons anytime
+
+Learning Journey Section
+
+Show a visual roadmap:
+
+AI Foundations →
+How AI Learns →
+Machine Learning →
+Generative AI →
+Prompt Engineering →
+AI Tools →
+AI Careers →
+Future of AI
+
+Why Choose AURA
+
+- Beginner-friendly
+- Structured curriculum
+- AI-powered guidance
+- Practical learning approach
+- Modern learning experience
+- Designed for long-term mastery
+
+Testimonials Section
+
+Display 3–4 realistic learner testimonials with profile images and ratings.
+
+Pricing Section
+
+Single Plan:
+
+AURA Premium
+
+- Full curriculum access
+- AI Tutor access
+- All quizzes
+- Progress tracking
+- Future updates
+
+Price:
+₹99/month
+
+CTA:
+Get Premium
+
+FAQ Section
+
+Include:
+
+- Who is AURA for?
+- Do I need technical knowledge?
+- How long does learning take?
+- Is the AI tutor included?
+- Can I learn at my own pace?
+
+Final CTA Section
+
+Headline:
+Start Your AI Journey Today
+
+Subheadline:
+Join learners preparing for the future with AI-powered education.
+
+Buttons:
+
+- Get Started
+- Learn More
+
+Footer
+
+- Logo
+- Quick Links
+- Privacy Policy
+- Terms of Service
+- Contact Information
+- Copyright © AURA
+
+Technical Requirements
+
+- Fast loading performance
+- SEO optimized
+- Accessibility friendly
+- Smooth animations
+- Modern React + Tailwind CSS implementation
+- Production-ready design
+- No mention of multiple language support anywhere on the website.
